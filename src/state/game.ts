@@ -125,6 +125,7 @@ export function nieuweRonde() {
     duoTeller: { ...s.duoTeller, [key]: (s.duoTeller[key] ?? 0) + 1 },
     ronde: {
       duo,
+      duoGetoond: false,
       opdrachtId: kaart.id,
       trekNr: (s.ronde?.trekNr ?? 0) + 1,
       gokken: {},
@@ -133,6 +134,11 @@ export function nieuweRonde() {
       prebus: null,
     },
   })
+}
+
+export function duoOnthuld() {
+  // de kaart krijgt een nieuw trekNr zodat ze pas nu van de stapel schuift
+  wijzigRonde((r) => ({ duoGetoond: true, trekNr: r.trekNr + 1 }), {}, false)
 }
 
 export function andereOpdracht() {

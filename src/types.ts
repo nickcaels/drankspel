@@ -46,6 +46,8 @@ export type PrebusState = {
 export type Ronde = {
   duo: [string, string]
   opdrachtId: string
+  /** false = de slotmachine moet het duo nog onthullen (ontbreekt in oudere opslag = al getoond) */
+  duoGetoond?: boolean
   /** telt elke getrokken kaart, voor de kaartanimatie */
   trekNr: number
   /** gokker-id -> duellist-id */
