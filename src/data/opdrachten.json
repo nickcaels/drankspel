@@ -1,0 +1,202 @@
+[
+  {
+    "id": "krokodillengevecht",
+    "naam": "Krokodillengevecht",
+    "uitleg": "Lig op je buik tegenover elkaar, steun op je ellebogen en probeer de ander zijn arm onderuit te duwen.",
+    "strafTekst": "3 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "push-ups",
+    "naam": "Push-ups",
+    "uitleg": "Doe tegelijk zoveel mogelijk push-ups. Wie het meeste haalt, wint.",
+    "strafTekst": "5 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "snelste-atje",
+    "naam": "Snelste atje",
+    "uitleg": "Tegelijk starten: wie zijn glas het snelst leeg heeft, wint.",
+    "strafTekst": "Atje",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "physical",
+    "naam": "Physical",
+    "uitleg": "Een fysiek krachtmeting naar keuze van de groep. Wie wint, wint.",
+    "strafTekst": "Atje",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "armworstelen",
+    "naam": "Armworstelen",
+    "uitleg": "Elleboog op tafel, handen in elkaar. Druk de arm van de ander neer.",
+    "strafTekst": "2 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "wie-ben-ik",
+    "naam": "Wie ben ik?",
+    "uitleg": "Elk krijgt een persoon toegewezen door de groep. Stel om beurten enkel ja/nee-vragen. Wie zijn persoon eerst raadt, wint.",
+    "strafTekst": "3 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "poker",
+    "naam": "1v1 poker",
+    "uitleg": "Eén hand poker tegen elkaar. Zet slokken in in plaats van geld.",
+    "strafTekst": "Het ingezette aantal slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "blad-steen-schaar",
+    "naam": "Blad steen schaar",
+    "uitleg": "Best of 3. Blad wint van steen, steen van schaar, schaar van blad.",
+    "strafTekst": "1 slok",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "freestyle",
+    "naam": "Freestyle bar om bar",
+    "uitleg": "Rap om beurten één bar op dezelfde beat. De eerste die niet rijmt of stilvalt, verliest.",
+    "strafTekst": "3 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "even-or-odd",
+    "naam": "Even or odd",
+    "uitleg": "Eén kiest even, de ander oneven. Tel tot 3 en steek allebei 1 tot 5 vingers op. Is de som even of oneven?",
+    "strafTekst": "2 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "prebus",
+    "naam": "Prebus",
+    "uitleg": "4 rondes: rood of zwart, hoger of lager, tussen of buiten, welk symbool. Wie de meeste fouten maakt, verliest.",
+    "strafTekst": "1 slok per fout antwoord, de verliezer (meeste fouten) drinkt daarbovenop 4 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": "prebus"
+  },
+  {
+    "id": "trivia",
+    "naam": "Trivia",
+    "uitleg": "5 vragen, om beurten antwoorden. Wie de meeste fouten heeft, verliest.",
+    "strafTekst": "1 slok per fout, 3 slokken voor wie de meeste fouten heeft",
+    "jury": false,
+    "actief": true,
+    "contentBron": "trivia",
+    "speciaal": null
+  },
+  {
+    "id": "categorie",
+    "naam": "Categorie",
+    "uitleg": "De groep kiest een categorie (bv. automerken). Noem om beurten iets uit die categorie. Wie niets meer weet of herhaalt, verliest.",
+    "strafTekst": "4 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "roast-battle",
+    "naam": "Roast battle",
+    "uitleg": "Roast elkaar om beurten. De groep beslist wie de beste roast had.",
+    "strafTekst": "3 slokken",
+    "jury": true,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "clash-royale",
+    "naam": "Clash Royale triple draft",
+    "uitleg": "Speel een Clash Royale triple draft tegen elkaar.",
+    "strafTekst": "1 slok",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "hitster",
+    "naam": "Hitster",
+    "uitleg": "Luister naar het nummer en raad het jaar. Wie het dichtst zit, wint.",
+    "strafTekst": "2 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": "hitster",
+    "speciaal": null
+  },
+  {
+    "id": "make-it-meme",
+    "naam": "Make it meme",
+    "uitleg": "Speel 1 ronde Make it meme. De groep beslist wie de beste meme maakte.",
+    "strafTekst": "Winnaar post een meme naar keuze op de story van de verliezer",
+    "jury": true,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "geboortedatum",
+    "naam": "Geboortedatum raden",
+    "uitleg": "Raad de geboortedatum van een bekend persoon. Wie er het dichtst bij zit, wint.",
+    "strafTekst": "5 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": "bekendePersonen",
+    "speciaal": null
+  },
+  {
+    "id": "staarwedstrijd",
+    "naam": "Staarwedstrijd",
+    "uitleg": "Neem allebei een slok water in je mond en kijk elkaar recht in de ogen. Wie eerst lacht of het water uitspuwt, verliest.",
+    "strafTekst": "3 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "ballieboyz",
+    "naam": "Ballieboyz",
+    "uitleg": "Speel Ballieboyz. Wie het verprutst, verliest.",
+    "strafTekst": "Wie het verprutst drinkt 2 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  }
+]
