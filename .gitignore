@@ -25,3 +25,6 @@ dist-ssr
 
 # Claude Code preview-config
 .claude/
+
+# hulpmiddelen voor het maken van content
+tools/

@@ -31,9 +31,13 @@ Andere commando's:
 
 - **Opdrachten**: `src/data/opdrachten.json`. Elke opdracht heeft `id`, `naam`, `uitleg`, `strafTekst`, `jury`, `actief`, `contentBron` (`"trivia"`, `"hitster"`, `"bekendePersonen"` of `null`) en `speciaal` (`"prebus"` of `null`).
 - **Contentlijsten** in `src/data/content/`:
-  - `trivia.json`: `[{ "vraag": "...", "antwoord": "..." }]`
-  - `hitster.json`: `[{ "titel": "...", "artiest": "...", "jaar": 1999, "link": "https://..." }]` (`link` is optioneel)
-  - `bekendePersonen.json`: `[{ "naam": "...", "geboortedatum": "12 maart 1990" }]`
+  - `trivia.json`: `[{ "vraag": "...", "antwoord": "..." }]` – het antwoord staat meteen onder de vraag.
+  - `hitster.json`: `[{ "titel": "...", "artiest": "...", "jaar": 1999, "link": "https://open.spotify.com/track/...", "preview": "https://p.scdn.co/mp3-preview/..." }]`
+    - `preview` is de 15–30 seconden lange mp3 die de app zelf afspeelt (titel en artiest blijven verborgen); `link` opent het volledige nummer in Spotify. Afspelen vraagt internet.
+    - De 100 nummers komen uit de Spotify-playlist "Hitster Bingo - Netherlands". Het jaar is het jaar van de originele release.
+  - `bekendePersonen.json`: `[{ "naam": "...", "geboortedatum": "12 maart 1990", "info": "beroep (hint)", "foto": "fotos/id.webp", "onthul": [0.3, 0.4, 0.6] }]`
+    - `foto` staat in `public/fotos/` (staand 3:4). `onthul` = tot welke hoogte (0 = boven, 1 = onder) de foto zichtbaar is in stap 1 (haar), 2 (wenkbrauwen) en 3 (mond); stap 4 toont alles. Zonder `onthul` gebruikt de app `[0.3, 0.42, 0.62]`.
+    - De foto's komen van Wikimedia Commons; makers en licenties staan in `fotoBronnen.json` en in de app onder Instellingen → Fotobronnen.
 
 Je kan die bestanden rechtstreeks op GitHub aanpassen (potlood-icoon → *Commit changes*); de site wordt dan automatisch opnieuw gebouwd.
 

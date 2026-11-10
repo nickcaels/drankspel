@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import fotoBronnenJson from '../data/content/fotoBronnen.json'
+
+const fotoBronnen = fotoBronnenJson as { naam: string; maker: string; licentie: string; bron: string }[]
 import { Knop, Modal } from '../components/ui'
 import { resetSpel } from '../state/game'
 import { allesAan, instellingen, isActief, OPDRACHTEN, zetActief } from '../state/opdrachten'
@@ -49,6 +52,21 @@ export function Instellingen({ onSluit }: { onSluit: () => void }) {
           )
         })}
       </ul>
+
+      <details className="rounded-2xl bg-paneel/60 p-3 text-sm text-white/60">
+        <summary className="cursor-pointer text-base font-bold text-white/70">Fotobronnen</summary>
+        <p className="mt-2">Foto's via Wikimedia Commons / Wikipedia.</p>
+        <ul className="mt-2 flex flex-col gap-1">
+          {fotoBronnen.map((f) => (
+            <li key={f.naam}>
+              <a href={f.bron} target="_blank" rel="noreferrer" className="underline">
+                {f.naam}
+              </a>
+              : {f.maker} – {f.licentie}
+            </li>
+          ))}
+        </ul>
+      </details>
 
       <div className="safe-pb flex flex-col gap-3 pt-4">
         <Knop variant="gevaar" onClick={() => setReset(true)}>

@@ -2,12 +2,20 @@ import { useState, type ReactNode } from 'react'
 import { CONTENT_AANTAL, toonContent } from '../state/game'
 import { CONTENT } from '../state/opdrachten'
 import type { ContentBron } from '../types'
+import { HitsterSpeler } from './HitsterSpeler'
+import { PersoonRaden } from './PersoonRaden'
 import { Knop, Modal } from './ui'
 
 const KNOP_TEKST: Record<ContentBron, string> = {
   trivia: `Toon ${CONTENT_AANTAL} triviavragen`,
-  hitster: `Toon ${CONTENT_AANTAL} nummers`,
-  bekendePersonen: `Toon ${CONTENT_AANTAL} bekende personen`,
+  hitster: 'Speel de nummers af 🎵',
+  bekendePersonen: 'Wie is dit? 📸',
+}
+
+const TITEL: Record<ContentBron, string> = {
+  trivia: `${CONTENT_AANTAL} triviavragen`,
+  hitster: 'Hitster',
+  bekendePersonen: 'Geboortedatum raden',
 }
 
 export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | null }) {
@@ -31,14 +39,16 @@ export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | 
         ) : (
           <div className="flex flex-col gap-3">
             <div className="flex items-center justify-between">
-              <h3 className="font-display text-2xl">{KNOP_TEKST[bron].replace('Toon ', '')}</h3>
-              <button className="rounded-xl px-3 py-2 text-white/60 active:bg-white/10" onClick={toonContent}>
-                ↻ Nieuwe
-              </button>
+              <h3 className="font-display text-2xl">{TITEL[bron]}</h3>
+              {bron === 'trivia' && (
+                <button className="rounded-xl px-3 py-2 text-white/60 active:bg-white/10" onClick={toonContent}>
+                  ↻ Nieuwe
+                </button>
+              )}
             </div>
-            {(idx ?? []).map((i, n) => (
-              <Item key={`${i}-${n}`} bron={bron} index={i} nr={n + 1} />
-            ))}
+            {bron === 'trivia' && <TriviaLijst idx={idx ?? []} />}
+            {bron === 'hitster' && open && <Reeks idx={idx ?? []} soort="nummer" render={(i) => <HitsterSpeler key={i} item={CONTENT.hitster[i]} />} />}
+            {bron === 'bekendePersonen' && <Reeks idx={idx ?? []} soort="persoon" render={(i) => <PersoonRaden key={i} item={CONTENT.bekendePersonen[i]} />} />}
           </div>
         )}
         <Knop variant="secundair" className="mt-4 w-full" onClick={() => setOpen(false)}>
@@ -49,44 +59,45 @@ export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | 
   )
 }
 
-function Item({ bron, index, nr }: { bron: ContentBron; index: number; nr: number }) {
-  const [zichtbaar, setZichtbaar] = useState(false)
-  let vraag: ReactNode
-  let antwoord: ReactNode
-  if (bron === 'trivia') {
-    const t = CONTENT.trivia[index]
-    vraag = t.vraag
-    antwoord = t.antwoord
-  } else if (bron === 'hitster') {
-    const h = CONTENT.hitster[index]
-    vraag = (
-      <>
-        {h.titel} <span className="text-white/60">– {h.artiest}</span>
-        {h.link && (
-          <a href={h.link} target="_blank" rel="noreferrer" className="ml-2 text-goud underline">
-            ▶ luister
-          </a>
-        )}
-      </>
-    )
-    antwoord = h.jaar
-  } else {
-    const p = CONTENT.bekendePersonen[index]
-    vraag = p.naam
-    antwoord = p.geboortedatum
-  }
+/** Trivia: vraag met het antwoord er meteen onder. */
+function TriviaLijst({ idx }: { idx: number[] }) {
   return (
-    <div className="rounded-2xl bg-nacht p-4">
-      <div className="text-lg leading-snug">
-        <span className="mr-2 font-black text-goud">{nr}.</span>
-        {vraag}
+    <>
+      {idx.map((i, n) => {
+        const t = CONTENT.trivia[i]
+        return (
+          <div key={`${i}-${n}`} className="rounded-2xl bg-nacht p-4">
+            <div className="text-lg leading-snug">
+              <span className="mr-2 font-black text-goud">{n + 1}.</span>
+              {t.vraag}
+            </div>
+            <div className="mt-2 rounded-xl bg-neon/20 px-3 py-2 text-lg font-bold">{t.antwoord}</div>
+          </div>
+        )
+      })}
+    </>
+  )
+}
+
+/** Eén item tegelijk, met bladeren naar het volgende/vorige. */
+function Reeks({ idx, soort, render }: { idx: number[]; soort: string; render: (i: number) => ReactNode }) {
+  const [pos, setPos] = useState(0)
+  if (idx.length === 0) return null
+  const p = Math.min(pos, idx.length - 1)
+  return (
+    <>
+      {render(idx[p])}
+      <div className="flex items-center gap-2">
+        <Knop variant="secundair" className="px-4" disabled={p === 0} onClick={() => setPos(p - 1)} aria-label="Vorige">
+          ←
+        </Knop>
+        <div className="flex-1 text-center text-white/60">
+          {soort} {p + 1}/{idx.length}
+        </div>
+        <Knop variant="secundair" className="px-4" disabled={p === idx.length - 1} onClick={() => setPos(p + 1)} aria-label="Volgende">
+          →
+        </Knop>
       </div>
-      <button
-        onClick={() => setZichtbaar((z) => !z)}
-        className={`mt-2 w-full rounded-xl px-3 py-2 text-left text-lg font-bold ${zichtbaar ? 'bg-neon/25 text-white' : 'bg-white/5 text-white/50'}`}
-      >
-        {zichtbaar ? antwoord : 'Tik om het antwoord te tonen'}
-      </button>
-    </div>
+    </>
   )
 }

@@ -12,8 +12,20 @@ export type Opdracht = {
 export type ContentBron = 'trivia' | 'hitster' | 'bekendePersonen'
 
 export type TriviaItem = { vraag: string; antwoord: string }
-export type HitsterItem = { titel: string; artiest: string; jaar: number; link?: string }
-export type BekendPersoonItem = { naam: string; geboortedatum: string }
+/** `preview` = 30 seconden mp3 van Spotify, `link` = het volledige nummer in Spotify */
+export type HitsterItem = { titel: string; artiest: string; jaar: number; link?: string; preview?: string }
+/**
+ * `foto` = pad in public/ (bv. "fotos/einstein.webp").
+ * `onthul` = hoogte (0..1 van boven) tot waar de foto zichtbaar is in stap 1, 2 en 3:
+ * haar, tot de wenkbrauwen, tot de mond. Stap 4 toont alles.
+ */
+export type BekendPersoonItem = {
+  naam: string
+  geboortedatum: string
+  info?: string
+  foto?: string
+  onthul?: [number, number, number]
+}
 
 export type Speler = { id: string; naam: string }
 

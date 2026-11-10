@@ -1,0 +1,602 @@
+[
+  {
+    "naam": "Albert Einstein",
+    "maker": "Oren Jack Turner",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+  },
+  {
+    "naam": "Isaac Newton",
+    "maker": "Godfrey Kneller",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton%2C_1689_(brightened).jpg"
+  },
+  {
+    "naam": "Charles Darwin",
+    "maker": "Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull & Fox) [3] derivative work: Beao",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+  },
+  {
+    "naam": "Galileo Galilei",
+    "maker": "Justus Sustermans",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff"
+  },
+  {
+    "naam": "Nikola Tesla",
+    "maker": "Napoleon Sarony",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg"
+  },
+  {
+    "naam": "Leonardo da Vinci",
+    "maker": "Attributed to Francesco Melzi",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png"
+  },
+  {
+    "naam": "Stephen Hawking",
+    "maker": "NASA",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg"
+  },
+  {
+    "naam": "Marie Curie",
+    "maker": "Henri Manuel",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+  },
+  {
+    "naam": "Socrates",
+    "maker": "Copy of Lysippos (?)",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+  },
+  {
+    "naam": "Plato",
+    "maker": "Marie-Lan Nguyen",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png"
+  },
+  {
+    "naam": "Aristoteles",
+    "maker": "After Lysippos",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+  },
+  {
+    "naam": "Julius Caesar",
+    "maker": "Ángel M. Felicísimo from Mérida, España",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"
+  },
+  {
+    "naam": "Alexander de Grote",
+    "maker": "Unknown authorUnknown author",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"
+  },
+  {
+    "naam": "Napoleon Bonaparte",
+    "maker": "Workshop of François Gérard",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_G%C3%A9rard_-_Napoleon_I_001.JPG"
+  },
+  {
+    "naam": "Mahatma Gandhi",
+    "maker": "Elliott & Fry",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi%2C_studio%2C_1931.jpg"
+  },
+  {
+    "naam": "Nelson Mandela",
+    "maker": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+    "licentie": "CC BY-SA 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+  },
+  {
+    "naam": "Martin Luther King Jr.",
+    "maker": "Yoichi Okamoto",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_(cropped).jpg"
+  },
+  {
+    "naam": "Abraham Lincoln",
+    "maker": "Alexander Gardner",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+  },
+  {
+    "naam": "Winston Churchill",
+    "maker": "onbekend",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+  },
+  {
+    "naam": "Anne Frank",
+    "maker": "Unknown photographer",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Anne_Frank_passport_photo%2C_May_1942_(cropped).jpg"
+  },
+  {
+    "naam": "Charlie Chaplin",
+    "maker": "Strauss-Peyton Studio",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg"
+  },
+  {
+    "naam": "Marilyn Monroe",
+    "maker": "Bert Parry",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Monroecirca1953.jpg"
+  },
+  {
+    "naam": "Marlon Brando",
+    "maker": "None visible/Paramount Pictures",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png"
+  },
+  {
+    "naam": "Meryl Streep",
+    "maker": "Ministry of culture, sports and Tourism- Lee Jeong-woo",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg"
+  },
+  {
+    "naam": "Tom Hanks",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg"
+  },
+  {
+    "naam": "Leonardo DiCaprio",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg"
+  },
+  {
+    "naam": "Brad Pitt",
+    "maker": "Harald Krichel",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg"
+  },
+  {
+    "naam": "Johnny Depp",
+    "maker": "Harald Krichel",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg"
+  },
+  {
+    "naam": "Morgan Freeman",
+    "maker": "U.S. Secretary of Defense",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg"
+  },
+  {
+    "naam": "Robert Downey Jr.",
+    "maker": "PhilipRomano",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg"
+  },
+  {
+    "naam": "Will Smith",
+    "maker": "TechCrunch",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg"
+  },
+  {
+    "naam": "Arnold Schwarzenegger",
+    "maker": "Bernhard Holub",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg"
+  },
+  {
+    "naam": "Clint Eastwood",
+    "maker": "Lance Cpl. Melissa I. Ugalde",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg"
+  },
+  {
+    "naam": "Steven Spielberg",
+    "maker": "Martin Kraft",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg"
+  },
+  {
+    "naam": "Christopher Nolan",
+    "maker": "PhilipRomano",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:ChristopherNolan-byPhilipRomano_(cropped).jpg"
+  },
+  {
+    "naam": "Quentin Tarantino",
+    "maker": "Gage Skidmore",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg"
+  },
+  {
+    "naam": "Emma Watson",
+    "maker": "Georges Biard",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg"
+  },
+  {
+    "naam": "Daniel Radcliffe",
+    "maker": "Philip Romano",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe.jpg"
+  },
+  {
+    "naam": "Zendaya",
+    "maker": "PhilipRomano",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+  },
+  {
+    "naam": "Keanu Reeves",
+    "maker": "Gabriel Hutchinson",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg"
+  },
+  {
+    "naam": "Elvis Presley",
+    "maker": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:YoungElvisPresley.jpg"
+  },
+  {
+    "naam": "Michael Jackson",
+    "maker": "Matthew Rolston; Distributed by Epic Records",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg"
+  },
+  {
+    "naam": "John Lennon",
+    "maker": "Bob Gruen; Distributed by Capitol Records",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg"
+  },
+  {
+    "naam": "Paul McCartney",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg"
+  },
+  {
+    "naam": "Freddie Mercury",
+    "maker": "Carl Lender",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg"
+  },
+  {
+    "naam": "David Bowie",
+    "maker": "Adam Bielawski",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg"
+  },
+  {
+    "naam": "Prince",
+    "maker": "Unknown authorUnknown author, based on File:Prince promo picture (1988; cropped).png",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Prince_promo_picture_(1988%3B_cropped_and_retouched).png"
+  },
+  {
+    "naam": "Bob Dylan",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg"
+  },
+  {
+    "naam": "Taylor Swift",
+    "maker": "iHeartRadioCA",
+    "licentie": "CC BY 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png"
+  },
+  {
+    "naam": "Beyoncé",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg"
+  },
+  {
+    "naam": "Rihanna",
+    "maker": "SIGMA",
+    "licentie": "CC BY 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png"
+  },
+  {
+    "naam": "Ed Sheeran",
+    "maker": "Number 10",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg"
+  },
+  {
+    "naam": "Adele",
+    "maker": "Marc E.",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Adele_2016.jpg"
+  },
+  {
+    "naam": "Kanye West",
+    "maker": "David Shankbone",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg"
+  },
+  {
+    "naam": "Jay-Z",
+    "maker": "Photo Courtesy of NYS Senate Media Services",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp"
+  },
+  {
+    "naam": "Eminem",
+    "maker": "Brendan_linden",
+    "licentie": "CC0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg"
+  },
+  {
+    "naam": "Billie Eilish",
+    "maker": "Raph_PH",
+    "licentie": "CC BY 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_(cropped).jpg"
+  },
+  {
+    "naam": "Bruno Mars",
+    "maker": "slgckgc",
+    "licentie": "CC BY 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg"
+  },
+  {
+    "naam": "Lady Gaga",
+    "maker": "Carlos M. Vazquez II",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden's_inauguration_(cropped_5).jpg"
+  },
+  {
+    "naam": "Luciano Pavarotti",
+    "maker": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+    "licentie": "CC BY-SA 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg"
+  },
+  {
+    "naam": "Pelé",
+    "maker": "Unknown authorUnknown author",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg"
+  },
+  {
+    "naam": "Diego Maradona",
+    "maker": "Unknown authorUnknown author",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg"
+  },
+  {
+    "naam": "Lionel Messi",
+    "maker": "Bryan Berlin",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  },
+  {
+    "naam": "Cristiano Ronaldo",
+    "maker": "Bryan Berlin",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+  },
+  {
+    "naam": "Johan Cruijff",
+    "maker": "Rob Mieremet / Anefo",
+    "licentie": "CC0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+  },
+  {
+    "naam": "Zinedine Zidane",
+    "maker": "Hadi Abyar",
+    "licentie": "CC BY 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg"
+  },
+  {
+    "naam": "Mohamed Salah",
+    "maker": "Bryan Berlin",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg"
+  },
+  {
+    "naam": "Michael Jordan",
+    "maker": "Zach Catanzareti Photo",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Michael_jordan_admad_rashad_(51276390562)_(cropped).jpg"
+  },
+  {
+    "naam": "LeBron James",
+    "maker": "Erik Drost",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg"
+  },
+  {
+    "naam": "Kobe Bryant",
+    "maker": "Keith Allison",
+    "licentie": "CC BY-SA 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_Dec_2014.jpg"
+  },
+  {
+    "naam": "Muhammad Ali",
+    "maker": "Ira Rosenberg",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg"
+  },
+  {
+    "naam": "Mike Tyson",
+    "maker": "Super Festivals",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg"
+  },
+  {
+    "naam": "Usain Bolt",
+    "maker": "Erik van Leeuwen",
+    "licentie": "GFDL",
+    "bron": "https://commons.wikimedia.org/wiki/File:Usain_Bolt_smiling_Berlin_2009.JPG"
+  },
+  {
+    "naam": "Roger Federer",
+    "maker": "Tatiana from Moscow, Russia",
+    "licentie": "CC BY-SA 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg"
+  },
+  {
+    "naam": "Rafael Nadal",
+    "maker": "Barcex",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg"
+  },
+  {
+    "naam": "Novak Djokovic",
+    "maker": "Andymiah",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg"
+  },
+  {
+    "naam": "Serena Williams",
+    "maker": "AndrewHenkelman",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png"
+  },
+  {
+    "naam": "Michael Phelps",
+    "maker": "Agência Brasil Fotografias",
+    "licentie": "CC BY 2.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg"
+  },
+  {
+    "naam": "Max Verstappen",
+    "maker": "Steffen Prößdorf",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg"
+  },
+  {
+    "naam": "Lewis Hamilton",
+    "maker": "Picture by Lauren Hurley / No 10 Downing Street",
+    "licentie": "OGL 3",
+    "bron": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg"
+  },
+  {
+    "naam": "Vincent van Gogh",
+    "maker": "Vincent van Gogh",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+  },
+  {
+    "naam": "Pablo Picasso",
+    "maker": "Argentina. Revista Vea y Lea",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg"
+  },
+  {
+    "naam": "Rembrandt van Rijn",
+    "maker": "Rembrandt",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+  },
+  {
+    "naam": "Salvador Dalí",
+    "maker": "Van Vechten, Carl, 1880-1964.",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg"
+  },
+  {
+    "naam": "William Shakespeare",
+    "maker": "Attributed to John Taylor",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor%2C_edited.jpg"
+  },
+  {
+    "naam": "Dante Alighieri",
+    "maker": "Wolfgang Sauber",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg"
+  },
+  {
+    "naam": "Wolfgang Amadeus Mozart",
+    "maker": "Johann Nepomuk della Croce",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+  },
+  {
+    "naam": "Ludwig van Beethoven",
+    "maker": "Joseph Karl Stieler",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler's_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+  },
+  {
+    "naam": "Johann Sebastian Bach",
+    "maker": "Elias Gottlob Haussmann",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+  },
+  {
+    "naam": "Frida Kahlo",
+    "maker": "Guillermo Kahlo",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg"
+  },
+  {
+    "naam": "Elon Musk",
+    "maker": "Gage Skidmore",
+    "licentie": "CC BY-SA 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped%2C_Rule_of_thirds).jpg"
+  },
+  {
+    "naam": "Bill Gates",
+    "maker": "Bogdan Hoyaux / European Union",
+    "licentie": "CC BY 4.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
+  },
+  {
+    "naam": "Steve Jobs",
+    "maker": "Matthew Yohe",
+    "licentie": "CC BY-SA 3.0",
+    "bron": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg"
+  },
+  {
+    "naam": "Mark Zuckerberg",
+    "maker": "The White House",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
+  },
+  {
+    "naam": "Jeff Bezos",
+    "maker": "SECWAR",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg"
+  },
+  {
+    "naam": "Barack Obama",
+    "maker": "Official White House Photo by Pete Souza",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg"
+  },
+  {
+    "naam": "Donald Trump",
+    "maker": "Daniel Torok",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+  },
+  {
+    "naam": "Paus Franciscus",
+    "maker": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "licentie": "zie bron",
+    "bron": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg"
+  },
+  {
+    "naam": "Koningin Elizabeth II",
+    "maker": "Donald McKague",
+    "licentie": "Public domain",
+    "bron": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg"
+  },
+  {
+    "naam": "David Attenborough",
+    "maker": "https://www.flickr.com/photos/ukgov/",
+    "licentie": "OGL 3",
+    "bron": "https://commons.wikimedia.org/wiki/File:David_Attenborough_in_2025.jpg"
+  }
+]
