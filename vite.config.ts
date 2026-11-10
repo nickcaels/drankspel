@@ -6,12 +6,15 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // Op GitHub Pages draait de app onder /<reponaam>/ — de workflow zet BASE_PATH.
 const base = process.env.BASE_PATH ?? '/'
+// ARTIFACT=1: versie voor een claude.ai-artifact, waar service workers niet bestaan
+const metPwa = !process.env.ARTIFACT
 
 export default defineConfig({
   base,
   plugins: [
     react(),
     tailwindcss(),
+    metPwa &&
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png', 'icon.svg'],
