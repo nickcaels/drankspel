@@ -160,6 +160,21 @@ export function toonContent() {
   wijzigRonde(() => ({ contentIdx: steekproef(lijst.length, CONTENT_AANTAL) }), {}, false)
 }
 
+/** Niemand kent dit item: vervang het op plek `pos` door een nog niet getoond item. */
+export function vervangContent(pos: number) {
+  const s = huidig()
+  const r = s.ronde
+  const bron = r && opdracht(r.opdrachtId)?.contentBron
+  if (!r || !bron || !r.contentIdx) return
+  const n = CONTENT[bron].length
+  const gebruikt = new Set(r.contentIdx)
+  const vrij = Array.from({ length: n }, (_, i) => i).filter((i) => !gebruikt.has(i))
+  if (vrij.length === 0) return
+  const nieuw = vrij[Math.floor(Math.random() * vrij.length)]
+  const contentIdx = r.contentIdx.map((v, i) => (i === pos ? nieuw : v))
+  wijzigRonde(() => ({ contentIdx }), {}, false)
+}
+
 export function gaNaar(scherm: Scherm) {
   commit({ ...huidig(), scherm }, false)
 }

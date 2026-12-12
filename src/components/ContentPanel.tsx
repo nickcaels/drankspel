@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react'
-import { CONTENT_AANTAL, toonContent } from '../state/game'
+import { CONTENT_AANTAL, toonContent, vervangContent } from '../state/game'
 import { CONTENT } from '../state/opdrachten'
 import type { ContentBron } from '../types'
 import { HitsterSpeler } from './HitsterSpeler'
@@ -72,6 +72,7 @@ function TriviaLijst({ idx }: { idx: number[] }) {
               {t.vraag}
             </div>
             <div className="mt-2 rounded-xl bg-neon/20 px-3 py-2 text-lg font-bold">{t.antwoord}</div>
+            <NiemandWeetHet className="mt-2" onClick={() => vervangContent(n)}>andere vraag</NiemandWeetHet>
           </div>
         )
       })}
@@ -87,6 +88,7 @@ function Reeks({ idx, soort, render }: { idx: number[]; soort: string; render: (
   return (
     <>
       {render(idx[p])}
+      <NiemandWeetHet onClick={() => vervangContent(p)}>{soort === 'nummer' ? 'ander nummer' : 'andere persoon'}</NiemandWeetHet>
       <div className="flex items-center gap-2">
         <Knop variant="secundair" className="px-4" disabled={p === 0} onClick={() => setPos(p - 1)} aria-label="Vorige">
           ←
@@ -99,5 +101,17 @@ function Reeks({ idx, soort, render }: { idx: number[]; soort: string; render: (
         </Knop>
       </div>
     </>
+  )
+}
+
+/** Niemand van de twee kent het: zelfde plek, nieuw item. */
+function NiemandWeetHet({ onClick, children, className = '' }: { onClick: () => void; children: ReactNode; className?: string }) {
+  return (
+    <button
+      onClick={onClick}
+      className={`w-full rounded-xl border-2 border-dashed border-white/20 px-3 py-3 text-lg font-bold text-white/75 active:bg-white/10 ${className}`}
+    >
+      🤷 Niemand weet het → {children}
+    </button>
   )
 }
