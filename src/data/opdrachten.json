@@ -208,5 +208,15 @@
     "actief": true,
     "contentBron": null,
     "speciaal": null
+  },
+  {
+    "id": "bottle-flip",
+    "naam": "Bottle flip",
+    "uitleg": "Flip om de beurt een fles in de lucht. Wie hem als eerste rechtop laat landen, wint.",
+    "strafTekst": "3 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
   }
 ]
