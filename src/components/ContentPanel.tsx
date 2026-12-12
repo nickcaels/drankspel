@@ -15,7 +15,7 @@ const KNOP_TEKST: Record<ContentBron, string> = {
 const TITEL: Record<ContentBron, string> = {
   trivia: `${CONTENT_AANTAL} triviavragen`,
   hitster: 'Hitster',
-  bekendePersonen: 'Geboortedatum raden',
+  bekendePersonen: 'Wie is dit?',
 }
 
 export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | null }) {

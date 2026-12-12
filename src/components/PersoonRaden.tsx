@@ -5,11 +5,10 @@ import type { BekendPersoonItem } from '../types'
 const STAP_TEKST = ['Alleen het haar', 'Tot de wenkbrauwen', 'Tot de mond', 'Het hele gezicht']
 const STANDAARD: [number, number, number] = [0.3, 0.42, 0.62]
 
-/** Foto die stap per stap van boven naar onder zichtbaar wordt; naam en datum blijven verborgen tot je ze toont. */
+/** Foto die stap per stap van boven naar onder zichtbaar wordt; de naam blijft verborgen tot je ze toont. */
 export function PersoonRaden({ item }: { item: BekendPersoonItem }) {
   const [stap, setStap] = useState(0)
   const [naam, setNaam] = useState(false)
-  const [datum, setDatum] = useState(false)
   const [hint, setHint] = useState(false)
   const grenzen = item.onthul ?? STANDAARD
   const zichtbaar = stap < 3 ? grenzen[stap] : 1
@@ -58,9 +57,6 @@ export function PersoonRaden({ item }: { item: BekendPersoonItem }) {
         setStap(3)
       }} label="Toon naam">
         <span className="font-display text-2xl">{item.naam}</span>
-      </Onthul>
-      <Onthul open={datum} onOpen={() => setDatum(true)} label="Toon geboortedatum">
-        <span className="font-display text-2xl text-goud">{item.geboortedatum}</span>
       </Onthul>
     </div>
   )

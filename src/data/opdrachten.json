@@ -172,8 +172,18 @@
   {
     "id": "geboortedatum",
     "naam": "Geboortedatum raden",
-    "uitleg": "Raad de geboortedatum van een bekend persoon. Wie er het dichtst bij zit, wint.",
+    "uitleg": "Raad allebei de geboortedatum (dag, maand en jaar) van je tegenspeler. Wie er het dichtst bij zit, wint.",
     "strafTekst": "5 slokken",
+    "jury": false,
+    "actief": true,
+    "contentBron": null,
+    "speciaal": null
+  },
+  {
+    "id": "wie-is-dit",
+    "naam": "Wie is dit?",
+    "uitleg": "Een foto van een bekend persoon wordt stap per stap zichtbaar: eerst het haar, dan tot de wenkbrauwen, tot de mond en tenslotte het hele gezicht. Wie als eerste de juiste naam roept, wint.",
+    "strafTekst": "3 slokken",
     "jury": false,
     "actief": true,
     "contentBron": "bekendePersonen",
