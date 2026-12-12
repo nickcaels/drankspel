@@ -8,9 +8,10 @@ export function Drinken() {
   const s = useSpel()
   const r = s.ronde
   const o = r && opdracht(r.opdrachtId)
-  if (!r || !o || !r.winnaar) return null
-  const verliezer = r.duo.find((id) => id !== r.winnaar)!
-  const gokkers = gokkersVan(s)
+  if (!r || !o || (!r.winnaar && !r.verliezer)) return null
+  const verliezer = r.verliezer ?? r.duo.find((id) => id !== r.winnaar)!
+  // verliest iemand buiten het duel, dan drinkt enkel die persoon
+  const gokkers = r.winnaar ? gokkersVan(s) : []
   const fout = gokkers.filter((p) => r.gokken[p.id] === verliezer)
   const juist = gokkers.filter((p) => r.gokken[p.id] === r.winnaar)
   const drinkers = [
@@ -22,7 +23,13 @@ export function Drinken() {
     <div className="flex flex-1 flex-col gap-5 px-4">
       <div className="text-center">
         <div className="text-lg text-white/60">
-          🏆 <span className="font-bold text-goud">{naamVan(s, r.winnaar)}</span> wint {o.naam}
+          {r.winnaar ? (
+            <>
+              🏆 <span className="font-bold text-goud">{naamVan(s, r.winnaar)}</span> wint {o.naam}
+            </>
+          ) : (
+            <>{naamVan(s, verliezer)} zat niet in het duel en verloor: enkel die persoon drinkt</>
+          )}
         </div>
         <h1 className="mt-1 font-display text-5xl text-roos">Drinken!</h1>
       </div>

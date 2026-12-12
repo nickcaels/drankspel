@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Knop, Modal, VsTitel } from '../components/ui'
-import { gaNaar, kiesWinnaar, naarPrebusKeuze, useSpel } from '../state/game'
+import { gaNaar, kiesVerliezer, kiesWinnaar, naarPrebusKeuze, useSpel } from '../state/game'
 import { opdracht } from '../state/opdrachten'
 import { naamVan } from './util'
 
@@ -28,7 +28,44 @@ export function Resultaat() {
     )
   }
 
+  if (o.speciaal === 'groep') return <VerliezerKiezen />
+
   return <WinnaarKiezen titel={o.jury ? 'De groep beslist: wie wint?' : 'Wie heeft gewonnen?'} />
+}
+
+/** Groepsspel: iedereen speelde mee, dus de verliezer kan iedereen zijn. */
+function VerliezerKiezen() {
+  const s = useSpel()
+  const r = s.ronde
+  if (!r) return null
+  return (
+    <div className="flex flex-1 flex-col gap-4 px-4">
+      <h1 className="text-center font-display text-3xl">Wie heeft verloren?</h1>
+      <p className="-mt-2 text-center text-white/60">Tik op wie als eerste niets meer wist</p>
+      <div className="grid grid-cols-2 gap-3">
+        {s.spelers.map((p) => {
+          const inDuel = r.duo.includes(p.id)
+          return (
+            <button
+              key={p.id}
+              onClick={() => kiesVerliezer(p.id)}
+              className={`flex min-h-20 flex-col items-center justify-center rounded-2xl px-3 py-3 font-display text-2xl break-words text-white shadow-[0_6px_0_rgba(0,0,0,0.45)] active:translate-y-1 ${
+                inDuel ? 'bg-gradient-to-br from-roos to-rose-900' : 'bg-paneel'
+              }`}
+            >
+              {p.naam}
+              {inDuel && <span className="font-sans text-xs font-bold tracking-widest text-white/75 uppercase">duel</span>}
+            </button>
+          )
+        })}
+      </div>
+      <div className="safe-pb mt-auto">
+        <Knop variant="stil" className="w-full" onClick={() => gaNaar('gokken')}>
+          ← Gokken aanpassen
+        </Knop>
+      </div>
+    </div>
+  )
 }
 
 /** Ook gebruikt na een Prebus-gelijkspel. */

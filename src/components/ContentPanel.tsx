@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
-import { CONTENT_AANTAL, toonContent, vervangContent } from '../state/game'
+import { CONTENT_AANTAL, toonContent, useSpel, vervangContent } from '../state/game'
+import { naamVan } from '../screens/util'
 import { CONTENT } from '../state/opdrachten'
 import type { ContentBron } from '../types'
 import { HitsterSpeler } from './HitsterSpeler'
@@ -10,12 +11,14 @@ const KNOP_TEKST: Record<ContentBron, string> = {
   trivia: `Toon ${CONTENT_AANTAL} triviavragen`,
   hitster: 'Speel de nummers af 🎵',
   bekendePersonen: 'Wie is dit? 📸',
+  wieBenIk: 'Toon de persoon 🤫',
 }
 
 const TITEL: Record<ContentBron, string> = {
   trivia: `${CONTENT_AANTAL} triviavragen`,
   hitster: 'Hitster',
   bekendePersonen: 'Wie is dit?',
+  wieBenIk: 'Wie ben ik?',
 }
 
 export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | null }) {
@@ -48,6 +51,7 @@ export function ContentKnop({ bron, idx }: { bron: ContentBron; idx: number[] | 
             </div>
             {bron === 'trivia' && <TriviaLijst idx={idx ?? []} />}
             {bron === 'hitster' && open && <Reeks idx={idx ?? []} soort="nummer" render={(i) => <HitsterSpeler key={i} item={CONTENT.hitster[i]} />} />}
+            {bron === 'wieBenIk' && idx && idx.length > 0 && <WieBenIk i={idx[0]} />}
             {bron === 'bekendePersonen' && <Reeks idx={idx ?? []} soort="persoon" render={(i) => <PersoonRaden key={i} item={CONTENT.bekendePersonen[i]} />} />}
           </div>
         )}
@@ -113,5 +117,43 @@ function NiemandWeetHet({ onClick, children, className = '' }: { onClick: () => 
     >
       🤷 Niemand weet het → {children}
     </button>
+  )
+}
+
+/** Eén persoon voor allebei de duellisten; enkel de groep kijkt naar de naam. */
+function WieBenIk({ i }: { i: number }) {
+  const s = useSpel()
+  const [zien, setZien] = useState(false)
+  const [beurt, setBeurt] = useState(0)
+  const p = CONTENT.wieBenIk[i]
+  const duo = s.ronde?.duo
+  if (!p || !duo) return null
+  return (
+    <>
+      <p className="text-center text-white/70">Duellisten: niet kijken! Enkel de groep ziet de naam.</p>
+      {zien ? (
+        <button onClick={() => setZien(false)} className="rounded-2xl bg-neon/25 px-4 py-6 text-center">
+          <div className="font-display text-4xl leading-tight">{p.naam}</div>
+          {p.info && <div className="mt-1 text-lg text-white/70">{p.info}</div>}
+          <div className="mt-2 text-sm text-white/50">tik om te verbergen</div>
+        </button>
+      ) : (
+        <button onClick={() => setZien(true)} className="kaart-rug rounded-2xl px-4 py-10 text-center text-xl font-bold text-white/90">
+          Tik om de persoon te tonen
+        </button>
+      )}
+      <NiemandWeetHet onClick={() => {
+        setZien(false)
+        vervangContent(0)
+      }}>andere persoon</NiemandWeetHet>
+      <div className="rounded-2xl bg-nacht p-4 text-center">
+        <div className="text-sm font-bold tracking-widest text-white/50 uppercase">Aan de beurt</div>
+        <div className="font-display text-3xl text-goud">{naamVan(s, duo[beurt])}</div>
+        <div className="text-white/60">1 ja/nee-vraag, of een gok</div>
+        <Knop variant="secundair" className="mt-3 w-full" onClick={() => setBeurt(1 - beurt)}>
+          Beurt voorbij → {naamVan(s, duo[1 - beurt])}
+        </Knop>
+      </div>
+    </>
   )
 }

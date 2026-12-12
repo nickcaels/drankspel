@@ -17,6 +17,8 @@ export const CONTENT = {
   trivia: trivia as TriviaItem[],
   hitster: hitster as HitsterItem[],
   bekendePersonen: bekendePersonen as BekendPersoonItem[],
+  // Wie ben ik? gebruikt dezelfde lijst, maar enkel de naam
+  wieBenIk: bekendePersonen as BekendPersoonItem[],
 } satisfies Record<ContentBron, unknown[]>
 
 export const instellingen = createPersistentStore<Instellingen>('drankspel:instellingen', () => ({

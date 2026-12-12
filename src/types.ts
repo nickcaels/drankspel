@@ -9,7 +9,7 @@ export type Opdracht = {
   speciaal: string | null
 }
 
-export type ContentBron = 'trivia' | 'hitster' | 'bekendePersonen'
+export type ContentBron = 'trivia' | 'hitster' | 'bekendePersonen' | 'wieBenIk'
 
 export type TriviaItem = { vraag: string; antwoord: string }
 /** `preview` = 30 seconden mp3 van Spotify, `link` = het volledige nummer in Spotify */
@@ -65,6 +65,8 @@ export type Ronde = {
   /** gokker-id -> duellist-id */
   gokken: Record<string, string>
   winnaar: string | null
+  /** groepsspel: wie als laatste overbleef (kan ook iemand buiten het duel zijn) */
+  verliezer?: string | null
   contentIdx: number[] | null
   prebus: PrebusState | null
 }

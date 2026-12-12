@@ -97,7 +97,7 @@ export function naarSpelers() {
 export function startOfVerder() {
   const s = huidig()
   if (s.spelers.length < 3) return
-  if (s.ronde && !s.ronde.winnaar) {
+  if (s.ronde && !s.ronde.winnaar && !s.ronde.verliezer) {
     const scherm: Scherm = s.ronde.prebus ? 'prebus' : 'duel'
     commit({ ...s, scherm }, false)
   } else {
@@ -223,6 +223,25 @@ export function kiesWinnaar(winnaarId: string) {
     if (op === winnaarId && stats[gokker]) stats[gokker] = { ...stats[gokker], juistGegokt: stats[gokker].juistGegokt + 1 }
   }
   commit({ ...s, stats, scherm: 'drinken', ronde: { ...r, winnaar: winnaarId } })
+}
+
+/** Groepsspel: de verliezer kan iedereen zijn. Zat hij in het duel, dan wint de ander en tellen de gokken. */
+export function kiesVerliezer(verliezerId: string) {
+  const s = huidig()
+  const r = s.ronde
+  if (!r || !s.spelers.some((p) => p.id === verliezerId)) return
+  const winnaar = r.duo.includes(verliezerId) ? r.duo.find((id) => id !== verliezerId)! : null
+  const stats = { ...s.stats }
+  for (const id of r.duo) {
+    const st = stats[id] ?? nul
+    stats[id] = { ...st, gespeeld: st.gespeeld + 1, gewonnen: st.gewonnen + (id === winnaar ? 1 : 0) }
+  }
+  if (winnaar) {
+    for (const [gokker, op] of Object.entries(r.gokken)) {
+      if (op === winnaar && stats[gokker]) stats[gokker] = { ...stats[gokker], juistGegokt: stats[gokker].juistGegokt + 1 }
+    }
+  }
+  commit({ ...s, stats, scherm: 'drinken', ronde: { ...r, winnaar, verliezer: verliezerId } })
 }
 
 // ---------- prebus ----------
